@@ -1,0 +1,512 @@
+{
+  "planningDate": "2026-12-19",
+  "start": {
+    "lat": 14.05,
+    "lon": 109.02
+  },
+  "end": {
+    "lat": 14.05,
+    "lon": 109.02
+  },
+  "shift": {
+    "start": 28800,
+    "end": 59400
+  },
+  "rest": {
+    "location": {
+      "lat": 14.05,
+      "lon": 109.02
+    },
+    "window": {
+      "start": 43200,
+      "end": 46800
+    },
+    "seconds": 3600
+  },
+  "mode": "MOTORCYCLE",
+  "profile": "RURAL",
+  "maxVisits": 30,
+  "solveSeconds": 3,
+  "tasks": [
+    {
+      "id": "rural-30-01",
+      "location": {
+        "lat": 14.043924,
+        "lon": 109.025884
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 78,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 32400,
+        "end": 39600
+      }
+    },
+    {
+      "id": "rural-30-02",
+      "location": {
+        "lat": 14.156494,
+        "lon": 108.979806
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 74,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-03",
+      "location": {
+        "lat": 13.965726,
+        "lon": 109.005212
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 25,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-04",
+      "location": {
+        "lat": 14.049204,
+        "lon": 109.01339
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 11,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-05",
+      "location": {
+        "lat": 14.156839,
+        "lon": 108.973769
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 60,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-06",
+      "location": {
+        "lat": 13.956511,
+        "lon": 109.002216
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 87,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-07",
+      "location": {
+        "lat": 14.052465,
+        "lon": 109.013229
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 41,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-08",
+      "location": {
+        "lat": 14.153906,
+        "lon": 108.96863
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 65,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 32400,
+        "end": 39600
+      }
+    },
+    {
+      "id": "rural-30-09",
+      "location": {
+        "lat": 13.953979,
+        "lon": 109.006735
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 72,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-10",
+      "location": {
+        "lat": 14.055988,
+        "lon": 109.014658
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 90,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-11",
+      "location": {
+        "lat": 14.164085,
+        "lon": 108.981689
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 64,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-12",
+      "location": {
+        "lat": 13.95415,
+        "lon": 109.0056
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 38,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-13",
+      "location": {
+        "lat": 14.041869,
+        "lon": 109.022086
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 15,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-14",
+      "location": {
+        "lat": 14.167321,
+        "lon": 108.967793
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 86,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-15",
+      "location": {
+        "lat": 13.961016,
+        "lon": 109.013688
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 12,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 32400,
+        "end": 39600
+      }
+    },
+    {
+      "id": "rural-30-16",
+      "location": {
+        "lat": 14.054839,
+        "lon": 109.023107
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 95,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-17",
+      "location": {
+        "lat": 14.159987,
+        "lon": 108.971743
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 71,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-18",
+      "location": {
+        "lat": 13.963791,
+        "lon": 109.017155
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 29,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-19",
+      "location": {
+        "lat": 14.044845,
+        "lon": 109.018286
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 74,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-20",
+      "location": {
+        "lat": 14.152653,
+        "lon": 108.969791
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 54,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-21",
+      "location": {
+        "lat": 13.958214,
+        "lon": 109.004325
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 91,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-22",
+      "location": {
+        "lat": 14.057942,
+        "lon": 109.012598
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 90,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 32400,
+        "end": 39600
+      }
+    },
+    {
+      "id": "rural-30-23",
+      "location": {
+        "lat": 14.167175,
+        "lon": 108.981589
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 32,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-24",
+      "location": {
+        "lat": 13.962923,
+        "lon": 109.018633
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 57,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-25",
+      "location": {
+        "lat": 14.049425,
+        "lon": 109.026197
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 23,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-26",
+      "location": {
+        "lat": 14.156363,
+        "lon": 108.982042
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 85,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-27",
+      "location": {
+        "lat": 13.966324,
+        "lon": 109.015523
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 46,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-28",
+      "location": {
+        "lat": 14.043037,
+        "lon": 109.026186
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 79,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "rural-30-29",
+      "location": {
+        "lat": 14.162204,
+        "lon": 108.967061
+      },
+      "eligible": true,
+      "locationVerified": false,
+      "mandatory": false,
+      "priority": 68,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 32400,
+        "end": 39600
+      }
+    },
+    {
+      "id": "rural-30-30",
+      "location": {
+        "lat": 13.967222,
+        "lon": 109.004998
+      },
+      "eligible": false,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 31,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    }
+  ]
+}

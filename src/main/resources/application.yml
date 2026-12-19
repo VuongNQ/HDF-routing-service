@@ -1,0 +1,23 @@
+server:
+  port: 8080
+  address: ${SERVER_ADDRESS:127.0.0.1}
+  error:
+    include-message: never
+spring:
+  application:
+    name: drs-routing-service
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+      fail-on-missing-creator-properties: true
+      fail-on-null-for-primitives: true
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+drs:
+  routing:
+    provider: ${ROUTING_PROVIDER:synthetic}
+    valhalla-url: ${VALHALLA_URL:http://localhost:8002}
+    graph-version: ${GRAPH_VERSION:unversioned}
