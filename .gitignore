@@ -1,0 +1,10 @@
+target/
+.env
+.idea/
+*.iml
+.DS_Store
+data/valhalla/*
+!data/valhalla/.gitkeep
+*.osm.pbf
+*.tar
+benchmark-results/

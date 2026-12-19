@@ -1,0 +1,832 @@
+{
+  "planningDate": "2026-12-19",
+  "start": {
+    "lat": 10.84,
+    "lon": 106.62
+  },
+  "end": {
+    "lat": 10.84,
+    "lon": 106.62
+  },
+  "shift": {
+    "start": 28800,
+    "end": 59400
+  },
+  "rest": {
+    "location": {
+      "lat": 10.84,
+      "lon": 106.62
+    },
+    "window": {
+      "start": 43200,
+      "end": 46800
+    },
+    "seconds": 3600
+  },
+  "mode": "MOTORCYCLE",
+  "profile": "URBAN",
+  "maxVisits": 50,
+  "solveSeconds": 3,
+  "tasks": [
+    {
+      "id": "urban-50-01",
+      "location": {
+        "lat": 10.845842,
+        "lon": 106.632936
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 44,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 32400,
+        "end": 39600
+      }
+    },
+    {
+      "id": "urban-50-02",
+      "location": {
+        "lat": 10.820927,
+        "lon": 106.621609
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 26,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-03",
+      "location": {
+        "lat": 10.850843,
+        "lon": 106.608653
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 82,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-04",
+      "location": {
+        "lat": 10.844642,
+        "lon": 106.628426
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 7,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-05",
+      "location": {
+        "lat": 10.821162,
+        "lon": 106.627339
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 12,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-06",
+      "location": {
+        "lat": 10.852198,
+        "lon": 106.608303
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 70,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-07",
+      "location": {
+        "lat": 10.841006,
+        "lon": 106.630661
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 1,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-08",
+      "location": {
+        "lat": 10.817472,
+        "lon": 106.626043
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 63,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 32400,
+        "end": 39600
+      }
+    },
+    {
+      "id": "urban-50-09",
+      "location": {
+        "lat": 10.849209,
+        "lon": 106.603271
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 61,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-10",
+      "location": {
+        "lat": 10.847768,
+        "lon": 106.635057
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 57,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-11",
+      "location": {
+        "lat": 10.818161,
+        "lon": 106.621763
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 59,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-12",
+      "location": {
+        "lat": 10.846909,
+        "lon": 106.60348
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 10,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-13",
+      "location": {
+        "lat": 10.846992,
+        "lon": 106.630983
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 61,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-14",
+      "location": {
+        "lat": 10.818988,
+        "lon": 106.622419
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 62,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-15",
+      "location": {
+        "lat": 10.852352,
+        "lon": 106.606496
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 33,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 32400,
+        "end": 39600
+      }
+    },
+    {
+      "id": "urban-50-16",
+      "location": {
+        "lat": 10.846589,
+        "lon": 106.62958
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 11,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-17",
+      "location": {
+        "lat": 10.816532,
+        "lon": 106.622377
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 4,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-18",
+      "location": {
+        "lat": 10.849011,
+        "lon": 106.605577
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 51,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-19",
+      "location": {
+        "lat": 10.847265,
+        "lon": 106.634362
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 45,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-20",
+      "location": {
+        "lat": 10.819644,
+        "lon": 106.628432
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 95,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-21",
+      "location": {
+        "lat": 10.848851,
+        "lon": 106.601097
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 8,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-22",
+      "location": {
+        "lat": 10.845726,
+        "lon": 106.629708
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 84,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 32400,
+        "end": 39600
+      }
+    },
+    {
+      "id": "urban-50-23",
+      "location": {
+        "lat": 10.820719,
+        "lon": 106.623465
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 74,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-24",
+      "location": {
+        "lat": 10.850715,
+        "lon": 106.604793
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 47,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-25",
+      "location": {
+        "lat": 10.845687,
+        "lon": 106.635067
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 48,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-26",
+      "location": {
+        "lat": 10.823949,
+        "lon": 106.622686
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 93,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-27",
+      "location": {
+        "lat": 10.846575,
+        "lon": 106.601537
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 76,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-28",
+      "location": {
+        "lat": 10.846663,
+        "lon": 106.630549
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 33,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-29",
+      "location": {
+        "lat": 10.816808,
+        "lon": 106.628847
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 64,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 32400,
+        "end": 39600
+      }
+    },
+    {
+      "id": "urban-50-30",
+      "location": {
+        "lat": 10.850242,
+        "lon": 106.60102
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 25,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-31",
+      "location": {
+        "lat": 10.846928,
+        "lon": 106.628724
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 39,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-32",
+      "location": {
+        "lat": 10.822344,
+        "lon": 106.622087
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 14,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-33",
+      "location": {
+        "lat": 10.850805,
+        "lon": 106.606185
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 44,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-34",
+      "location": {
+        "lat": 10.845741,
+        "lon": 106.633881
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 49,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-35",
+      "location": {
+        "lat": 10.823466,
+        "lon": 106.622495
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 18,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-36",
+      "location": {
+        "lat": 10.847833,
+        "lon": 106.603463
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 14,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 32400,
+        "end": 39600
+      }
+    },
+    {
+      "id": "urban-50-37",
+      "location": {
+        "lat": 10.847236,
+        "lon": 106.63014
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 83,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-38",
+      "location": {
+        "lat": 10.818375,
+        "lon": 106.622118
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 65,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-39",
+      "location": {
+        "lat": 10.852869,
+        "lon": 106.602074
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 43,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-40",
+      "location": {
+        "lat": 10.843474,
+        "lon": 106.635226
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 33,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-41",
+      "location": {
+        "lat": 10.818,
+        "lon": 106.628153
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 60,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-42",
+      "location": {
+        "lat": 10.84783,
+        "lon": 106.60612
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 57,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-43",
+      "location": {
+        "lat": 10.841121,
+        "lon": 106.634737
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 57,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 32400,
+        "end": 39600
+      }
+    },
+    {
+      "id": "urban-50-44",
+      "location": {
+        "lat": 10.817113,
+        "lon": 106.628784
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 21,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-45",
+      "location": {
+        "lat": 10.853802,
+        "lon": 106.606428
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 92,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-46",
+      "location": {
+        "lat": 10.840654,
+        "lon": 106.633406
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 77,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-47",
+      "location": {
+        "lat": 10.823611,
+        "lon": 106.622383
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 63,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-48",
+      "location": {
+        "lat": 10.849912,
+        "lon": 106.603189
+      },
+      "eligible": true,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 59,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-49",
+      "location": {
+        "lat": 10.84161,
+        "lon": 106.631021
+      },
+      "eligible": true,
+      "locationVerified": false,
+      "mandatory": false,
+      "priority": 49,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 28800,
+        "end": 59400
+      }
+    },
+    {
+      "id": "urban-50-50",
+      "location": {
+        "lat": 10.816867,
+        "lon": 106.624812
+      },
+      "eligible": false,
+      "locationVerified": true,
+      "mandatory": false,
+      "priority": 72,
+      "serviceSeconds": 1200,
+      "window": {
+        "start": 32400,
+        "end": 39600
+      }
+    }
+  ]
+}

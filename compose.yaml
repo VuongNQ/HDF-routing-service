@@ -1,0 +1,22 @@
+services:
+  api:
+    build: .
+    environment:
+      SERVER_ADDRESS: 0.0.0.0
+      ROUTING_PROVIDER: ${ROUTING_PROVIDER:-synthetic}
+      VALHALLA_URL: http://valhalla:8002
+      GRAPH_VERSION: ${GRAPH_VERSION:-unversioned}
+    ports:
+      - "127.0.0.1:8080:8080"
+  valhalla:
+    profiles: [real]
+    image: ${VALHALLA_IMAGE:-ghcr.io/valhalla/valhalla-scripted:3.7.0}
+    volumes:
+      - ./data/valhalla:/custom_files
+    environment:
+      serve_tiles: "True"
+      force_rebuild: "False"
+      build_elevation: "False"
+      build_admins: "True"
+      build_time_zones: "True"
+    # No host port: use the adapter. The first graph build can take significant time.

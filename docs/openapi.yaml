@@ -1,0 +1,117 @@
+openapi: 3.1.0
+info:
+  title: DRS routing research API
+  version: 0.1.0
+servers:
+  - url: http://127.0.0.1:8080
+paths:
+  /api/v1/routing/matrix:
+    post:
+      summary: Directed time and distance matrix, null means unreachable
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/PointsRequest'}
+      responses:
+        '200': {description: Matrix in seconds and meters plus provider and graphVersion}
+        '400': {description: Invalid request}
+        '502': {description: Upstream unavailable}
+  /api/v1/routing/route:
+    post:
+      summary: Route in given order
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/PointsRequest'}
+      responses:
+        '200': {description: Route legs with seconds meters and optional polyline6}
+        '502': {description: Upstream unavailable}
+  /api/v1/schedule/optimize:
+    post:
+      summary: OR-Tools single FC scheduling
+      parameters:
+        - {name: includeRoute, in: query, schema: {type: boolean, default: true}}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/PlanRequest'}
+      responses:
+        '200': {description: PlanResult with status stops unscheduled metrics and optional route}
+        '400': {description: Invalid request}
+        '429': {description: Planner busy}
+        '502': {description: Upstream matrix unavailable}
+  /api/v1/schedule/baseline:
+    post:
+      summary: Greedy cheapest insertion baseline
+      parameters:
+        - {name: includeRoute, in: query, schema: {type: boolean, default: false}}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/PlanRequest'}
+      responses:
+        '200': {description: PlanResult with same contract as optimize}
+        '400': {description: Invalid request}
+components:
+  schemas:
+    Point:
+      type: object
+      additionalProperties: false
+      required: [lat, lon]
+      properties:
+        lat: {type: number, minimum: -90, maximum: 90}
+        lon: {type: number, minimum: -180, maximum: 180}
+    Mode: {type: string, enum: [AUTO, MOTORCYCLE, MOTOR_SCOOTER]}
+    Window:
+      type: object
+      additionalProperties: false
+      required: [start, end]
+      properties:
+        start: {type: integer, minimum: 0, maximum: 86399}
+        end: {type: integer, minimum: 1, maximum: 86400}
+    PointsRequest:
+      type: object
+      additionalProperties: false
+      required: [points, mode]
+      properties:
+        points: {type: array, minItems: 2, maxItems: 63, items: {$ref: '#/components/schemas/Point'}}
+        mode: {$ref: '#/components/schemas/Mode'}
+    Task:
+      type: object
+      additionalProperties: false
+      required: [id, location, eligible, locationVerified, mandatory, priority, serviceSeconds, window]
+      properties:
+        id: {type: string, pattern: '^[A-Za-z0-9_-]{1,64}$'}
+        location: {$ref: '#/components/schemas/Point'}
+        eligible: {type: boolean}
+        locationVerified: {type: boolean}
+        mandatory: {type: boolean}
+        priority: {type: integer, minimum: 0, maximum: 100}
+        serviceSeconds: {type: integer, minimum: 1, maximum: 86400}
+        window: {$ref: '#/components/schemas/Window'}
+    PlanRequest:
+      type: object
+      additionalProperties: false
+      required: [planningDate, start, end, shift, rest, mode, profile, maxVisits, solveSeconds, tasks]
+      properties:
+        planningDate: {type: string, format: date}
+        start: {$ref: '#/components/schemas/Point'}
+        end: {$ref: '#/components/schemas/Point'}
+        shift: {$ref: '#/components/schemas/Window'}
+        rest:
+          type: object
+          additionalProperties: false
+          required: [location, window, seconds]
+          properties:
+            location: {$ref: '#/components/schemas/Point'}
+            window: {$ref: '#/components/schemas/Window'}
+            seconds: {type: integer, minimum: 1, maximum: 86400}
+        mode: {$ref: '#/components/schemas/Mode'}
+        profile: {type: string, enum: [TIME, DISTANCE, COVERAGE, URBAN, RURAL, BALANCED]}
+        maxVisits: {type: integer, minimum: 0, maximum: 60}
+        solveSeconds: {type: integer, minimum: 1, maximum: 10}
+        tasks: {type: array, maxItems: 60, items: {$ref: '#/components/schemas/Task'}}

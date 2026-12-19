@@ -1,0 +1,41 @@
+name: Java POC checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - run: mvn -B -ntp verify
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check generated fixtures are reproducible
+        run: node scripts/generate-fixtures.mjs && git diff --exit-code -- fixtures
+      - name: Run synthetic HTTP benchmark
+        run: |
+          java -jar target/routing-service-0.1.0-SNAPSHOT.jar > /tmp/drs-api.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true; cat /tmp/drs-api.log' EXIT
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:8080/actuator/health; then break; fi
+            sleep 1
+          done
+          curl -fsS http://127.0.0.1:8080/actuator/health
+          node scripts/benchmark.mjs urban-30 rural-20
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: synthetic-benchmark
+          path: benchmark-results/results.json
+          if-no-files-found: ignore
